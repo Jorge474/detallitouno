@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Nuestra Historia 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .book {
+      width: 380px;
+      height: 540px;
+      perspective: 1700px;
+    }
+
+    @media (max-width: 480px) {
+      .book {
+        width: 300px;
+        height: 460px;
+      }
+    }
+
+    .page {
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      background: #fdf1dc;
+      border-radius: 10px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+      transform-origin: left;
+      transition: transform 1s ease;
+      backface-visibility: hidden;
+      padding: 25px;
+      box-sizing: border-box;
+    }
+
+    .page h2 {
+     font-family: 'Playfair Display', serif;
+     color: #c9184a;
+     margin-bottom: 10px;
+     text-align: center;
+    }
+    .page p {
+      font-size: 0.55rem;
+      color: #000000;
+      line-height: 1.5;
+    }
+
+    .page img {
+      width: 65%;
+      display: block;
+      border-radius: 10px;
+      margin: 12px auto;
+      object-fit: cover;
+    }
+
+    .page.flipped {
+      transform: rotateY(-180deg);
+    }
+
+    .controls {
+      position: absolute;
+      top: 50%;
+      width: 85%;
+      left: 7.5%;
+      display: flex;
+      justify-content: space-between;
+      transform: translateY(-50%);
+      pointer-events: none;
+    }
+
+    .controls button {
+      pointer-events: all;
+    }
+
+    button {
+      border: none;
+      padding: 12px 20px;
+      border-radius: 30px;
+      background: linear-gradient(135deg, #a50f0f, #d61818);
+      color: white;
+      font-size: 0.9rem;
+      cursor: pointer;
+      box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+    }
+
+    button:disabled {
+      opacity: 0.5;
+    }
+  </style>
+</head>
+<body>
+
+<div class="book" id="book">
+
+  <!-- Portada -->
+  <div class="page" style="z-index: 5;">
+    <h2 style="text-align:center; font-size:1.6rem;">Nuestro Librito astetik 💖</h2>
+    <img src="juntos.jpeg">
+    <p style="text-align:center; font-size:0.9rem;">
+      "Un librito en el que narro un poco de mi sentir hacia ti durante todos estos meses" ✨
+    </p>
+  </div>
+
+  <div class="page" style="z-index: 4;">
+    <h2>Nuestras primeros momentos :3 💕</h2>
+    <img src="comienzo.jpeg">
+    <p>
+      Toda relación tiene un comienzo y el de nosotros aunque fue por un videojuego 
+      nunca le quito que el proceso fue hermoso, desde ver una peli juntos hasta este momento
+      en el que nos amamos mas que nunca,me mostraste y me enseñaste el placer de amar y de sentir 
+      seguridad,nunca olvidare nuestro primer hola,las veces que jugamos juntos,nuestas primeras llamadas
+      y los momentos bonitos que pase contigo en el que nos fuimos conociendo más y más.Te amo demasiado, 
+      ¿recuerdas nuestros primeros besos en llamada?
+      
+    </p>
+  </div>
+
+  <div class="page" style="z-index: 3;">
+    <h2>Nuestro proceso :3</h2>
+    <img src="proceso.jpeg">
+    <p>
+      En realidad nunca supe como decirte mis sentimientos en un primer momento,nunca habia sentido algo tan 
+      fuerte por alguien,la verdad siempre que te veo me siento muy afortunado de tenerte,muchas veces me acuerdo de
+      lo emocionada que estabas cuando te di las flores, de cuando lloraste por la primera pagina que te hice,de cuando 
+      nos quedabamos hasta tarde y dormir juntos,jugar,viendo pelis,pasar juntos, pasar con JC,de nuestros te amo y tambien de nuestros inconvenientes
+      como pequeñas discusiones o problemas,y de algunos momentos calientes jaja,la verdad muchas veces me gustaria que la distancia termine despues de 5 meses juntos es lo
+      que mas deseo,te amo,se que muy pronto seran mas momentos juntos y sobretodo en persona,¿te acuerdas de nuestras primeras noches juntos?
+    </p>
+  </div>
+
+  <div class="page" style="z-index: 2;">
+    <h2>Nuestra actualidad :3</h2>
+    <img src="actualidad.jpeg">
+    <p>
+      :3 Estamos a unos dias de san valentin la verdad tengo muchas cosas planeadas para ese dia,a demás de muchas ideas de presentes,
+      enante me puse a pensar de lo feliz que te haria volver a recibir flores,aun recuerdo muchas preguntas que me has hecho y de lo feliz que me haria
+      saber que te sientes amada conmigo. Venimos de una discusion y la verdad me gusta ver como los dos ponemos de nuestra parte para que nuestra relación mejore
+      ,enserio te amo,enserio siempre cada noche antes de dormir pienso en ti,la verdad muchas veces me gustaria que cada sueño que tengo contigo se cumpla y si se cumpliran que sea lo mas rápido posible
+      porque te amo y me hace mucha ilusión ya poder abrazarte,cantar y bailar juntos,pasar momentos juntos y ser solo nosotros dos,te amo mi cachetona de ojitos lindos,
+      ¿te acuerdas de un momento conmovedor a mi lado?
+    </p>
+  </div>
+
+  <div class="page" style="z-index: 1;">
+    <h2>Hoy y siempre 💖</h2>
+    <img src="futuro.jpeg">
+    <p>
+      ¿5 meses juntos?, podria parecer poco pero para una relación a distancia y con muchas dificultades es demasiado,pero no pienso detenerme aqui,
+      la verdad quiero estar años y decadas con vos,quiero estar toda mi vida contigo,con vos,con mi amada,me encanta cuando hablamos de nuestro futuro,ame enante que me preguntaste que cuando nos abrazariamos,
+      enserio estoy muy obsesionado contigo y trabajare duro para que nuestro futuro juntos se cumpla,lo emocionada que te pones cuando hablamos de andromeda es inigualable,te amo mi princesa,la verdad ya quiero estar contigo
+      muakk, mi pequeña engreida,se que nos ira muy bien juntos,la verdad amo esta relación y sobretodo te amo a ti mi pequeña,¿Cómo te imaginas nuestro futuro juntos?
+    </p>
+  </div>
+
+</div>
+
+<div class="controls">
+  <button onclick="prevPage()">⬅</button>
+  <button onclick="nextPage()">➡</button>
+</div>
+
+<script>
+  const pages = document.querySelectorAll('.page');
+  let current = 0;
+
+  function nextPage() {
+    if (current < pages.length) {
+      pages[current].classList.add('flipped');
+      current++;
+    }
+  }
+
+  function prevPage() {
+    if (current > 0) {
+      current--;
+      pages[current].classList.remove('flipped');
+    }
+  }
+</script>
+
+</body>
+</html>
